@@ -43,7 +43,7 @@
 
 <h2 align="center">CURRENT PROJECT</h2>
 
-<h1 align="center">Coming Soon/h1>
+<h1 align="center">Coming Soon</h1>
 
 <p align="center">
   <em>TBC</em>
