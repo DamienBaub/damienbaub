@@ -9,13 +9,12 @@
 <h2 align="center">Hi, I'm Damien</h2>
 
 <p align="center">
-  <strong>Founder & Developer at Teralia Games</strong>
+  <strong>Founder & Developer at Teralia Games Studio</strong>
 </p>
 
 <p align="center">
-  Solo indie developer building polished mobile games with
-  <strong>Godot 4</strong> and <strong>GDScript</strong>
-  for <strong>Android</strong> and <strong>iOS</strong>.
+  Solo indie developer building polished games with
+  <strong>Godot 4</strong> and <strong>GDScript</strong>.
 </p>
 
 <br>
@@ -44,15 +43,14 @@
 
 <h2 align="center">CURRENT PROJECT</h2>
 
-<h1 align="center">Traffic it!</h1>
+<h1 align="center">Coming Soon/h1>
 
 <p align="center">
-  <em>A mobile traffic-management puzzle game built around timing, flow and quick decisions.</em>
+  <em>TBC</em>
 </p>
 
 <p align="center">
-  Control traffic lights, manage road flow and keep traffic moving
-  through increasingly challenging levels.
+  TBC
 </p>
 
 <p align="center">
@@ -80,7 +78,7 @@
 <h2 align="center">PROGRAMMING BACKGROUND</h2>
 
 <p align="center">
-  Python · JavaScript · Ruby · Java · Ruby on Rails · HTML · CSS
+  Python · GDScript · JavaScript · Ruby · Java · Ruby on Rails · HTML · CSS
 </p>
 
 <br>
